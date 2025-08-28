@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>app59-square-console</title>
+  <style>
+    body { font-family: sans-serif; text-align: center; margin-top: 50px; }
+    button { padding: 10px 20px; font-size: 16px; }
+  </style>
+</head>
+<body>
+  <h1>app59-square-console ⬛</h1>
+  <p>ボタンを押すと 1〜10 のランダムな数を取り、その二乗をコンソールに表示します</p>
+  <button id="squareBtn">実行</button>
+
+  <script>
+    /*---- 1) DOM参照 ---------------------------*/
+    const squareBtnEl = document.getElementById('squareBtn');
+
+    /*---- 2) 関数 ------------------------------*/
+    // TODO: 1〜10 のランダムな整数を作る
+    // TODO: その数を二乗して console.log する関数を作る
+    const randomFunc = () => {
+      // ランダムな整数の2乗
+      const randomIntegerValue = Math.floor(Math.random() * 10) + 1;
+      // 表示
+      console.log(`ランダムな値：${randomIntegerValue}`);
+
+      console.log(`ランダムな値 × 2：${randomIntegerValue * 2}`);
+
+      console.log(`2乗した値：${randomIntegerValue * randomIntegerValue}`);
+    };
+
+    /*---- 3) イベント登録 ----------------------*/
+    // TODO: ボタンがクリックされたときに関数を呼び出す
+    squareBtnEl.addEventListener('click', () => {
+      randomFunc();
+    });
+  </script>
+</body>
+</html>
